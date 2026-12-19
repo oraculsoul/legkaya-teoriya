@@ -1,0 +1,1 @@
+# legkaya-teoriya
